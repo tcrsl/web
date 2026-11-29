@@ -1,6 +1,29 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
+      "ca": "El naixement de la primera cabina doble per a operaris",
+      "es": "El nacimiento de la primera cabina doble para operarios"
+    },
+    "text": {
+      "ca": "A la dècada dels anys 30, els fabricants de camions van començar a dissenyar cabines dobles per transportar les colles de treballadors i les seves eines. Aquest avenç va permetre que els equips de manteniment arribessin a les obres de manera més eficient i segura, consolidant el camió com un vehicle de suport logístic integral.",
+      "es": "En la década de los años 30, los fabricantes de camiones empezaron a diseñar cabinas dobles para transportar a las cuadrillas de trabajadores y sus herramientas. Este avance permitió que los equipos de mantenimiento llegaran a las obras de manera más eficiente y segura, consolidando el camión como un vehículo de soporte logístico integral."
+    },
+    "fonts": [
+      {
+        "nom": "Volvo Trucks History",
+        "url": "https://www.volvotrucks.com"
+      },
+      {
+        "nom": "Mercedes-Benz Truck Museum",
+        "url": "https://www.mercedes-benz.com"
+      }
+    ],
+    "data": "2026-11-29"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1924",
     "titol": {
       "ca": "El naixement de la primera cabina amb sistema de calefacció",
