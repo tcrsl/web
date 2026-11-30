@@ -1,5 +1,26 @@
 [
   {
+    "categoria": "curiositat-tecnica",
+    "any": "1981",
+    "titol": {
+      "ca": "L'arribada del sistema ABS als camions de gran tonatge",
+      "es": "La llegada del sistema ABS a los camiones de gran tonaje"
+    },
+    "text": {
+      "ca": "L'any 1981, Mercedes-Benz i WABCO van marcar un abans i un després en la seguretat del transport pesant en introduir el primer sistema de frens antiblocatge (ABS) electrònic adaptat a camions de sèrie. Aquesta innovació va evitar que les rodes es bloquegessin durant les frenades d'emergència amb càrregues pesants, millorant dràsticament el control de la direcció i reduint el perillós efecte tisora en els vehicles articulats.",
+      "es": "En 1981, Mercedes-Benz y WABCO marcaron un antes y un después en la seguridad del transporte pesado al introducir el primer sistema de frenos antibloqueo (ABS) electrónico adaptado a camiones de serie. Esta innovación evitó que las ruedas se bloquearan durante las frenadas de emergencia con cargas pesadas, mejorando drásticamente el control de la dirección y reduciendo el peligroso efecto tijera en los vehículos articulados."
+    },
+    "fonts": [
+      {
+        "nom": "Mercedes-Benz Group"
+      },
+      {
+        "nom": "WABCO"
+      }
+    ],
+    "data": "2026-11-30"
+  },
+  {
     "categoria": "historia-maquinaria",
     "any": "1930",
     "titol": {
