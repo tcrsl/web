@@ -1,5 +1,28 @@
 [
   {
+    "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
+      "ca": "El naixement de la primera cabina amb capó rebaixat",
+      "es": "El nacimiento de la primera cabina con capó rebajado"
+    },
+    "text": {
+      "ca": "A la dècada dels trenta, el disseny dels camions va canviar radicalment amb l'arribada del capó rebaixat. Aquesta innovació en l'enginyeria va permetre millorar significativament la visibilitat del conductor i optimitzar l'espai total del vehicle per al transport de mercaderies.",
+      "es": "En la década de los treinta, el diseño de los camiones cambió radicalmente con la llegada del capó rebajado. Esta innovación en la ingeniería permitió mejorar significativamente la visibilidad del conductor y optimizar el espacio total del vehículo para el transporte de mercancías."
+    },
+    "fonts": [
+      {
+        "nom": "Volvo Group Historical Archive",
+        "url": "https://www.volvogroup.com/en/about/history.html"
+      },
+      {
+        "nom": "Smithsonian National Museum of American History",
+        "url": "https://americanhistory.si.edu"
+      }
+    ],
+    "data": "2026-12-01"
+  },
+  {
     "categoria": "curiositat-tecnica",
     "any": "1981",
     "titol": {
