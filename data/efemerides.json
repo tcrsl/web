@@ -3,6 +3,29 @@
     "categoria": "historia-maquinaria",
     "any": "1924",
     "titol": {
+      "ca": "El naixement de la primera caixa de canvis sincronitzada",
+      "es": "El nacimiento de la primera caja de cambios sincronizada"
+    },
+    "text": {
+      "ca": "L'any 1924, Earl Thompson va introduir el primer sistema de sincronització per a caixes de canvis, una innovació que va revolucionar la conducció. Aquesta tecnologia va permetre als conductors canviar de marxa de manera suau i sense sorolls, millorant notablement la vida útil dels engranatges dels nostres camions.",
+      "es": "En 1924, Earl Thompson introdujo el primer sistema de sincronización para cajas de cambios, una innovación que revolucionó la conducción. Esta tecnología permitió a los conductores cambiar de marcha de manera suave y sin ruidos, mejorando notablemente la vida útil de los engranajes de nuestros camiones."
+    },
+    "fonts": [
+      {
+        "nom": "Society of Automotive Engineers (SAE International)",
+        "url": "https://www.sae.org"
+      },
+      {
+        "nom": "General Motors Heritage Center",
+        "url": "https://www.gmheritagecenter.com"
+      }
+    ],
+    "data": "2026-12-06"
+  },
+  {
+    "categoria": "historia-maquinaria",
+    "any": "1924",
+    "titol": {
       "ca": "El naixement de la primera caixa de canvis de cinc velocitats",
       "es": "El nacimiento de la primera caja de cambios de cinco velocidades"
     },
