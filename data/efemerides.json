@@ -1,5 +1,24 @@
 [
   {
+    "categoria": "curiositat-tecnica",
+    "any": "1946",
+    "titol": {
+      "ca": "L'aparició del retardador electromagnètic Telma",
+      "es": "La aparición del retardador electromagnético Telma"
+    },
+    "text": {
+      "ca": "L'any 1946, es va brevetar el primer retardador electromagnètic per a vehicles pesants, desenvolupat posteriorment per la companyia Telma. Aquest sistema permet frenar camions de gran tonatge utilitzant corrents d'Foucault sense cap mena de fricció mecànica. Gràcies a aquesta innovació, es va reduir dràsticament el desgast dels frens tradicionals i es va millorar la seguretat en descensos pronunciats.",
+      "es": "En el año 1946, se patentó el primer retardador electromagnético para vehículos pesados, desarrollado posteriormente por la compañía Telma. Este sistema permite frenar camiones de gran tonaje utilizando corrientes de Foucault sin ningún tipo de fricción mecánica. Gracias a esta innovación, se redujo drásticamente el desgaste de los frenos tradicionales y se mejoró la seguridad en descensos pronunciados."
+    },
+    "fonts": [
+      {
+        "nom": "Telma",
+        "url": "https://www.telma.com"
+      }
+    ],
+    "data": "2026-12-07"
+  },
+  {
     "categoria": "historia-maquinaria",
     "any": "1924",
     "titol": {
