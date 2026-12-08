@@ -1,5 +1,24 @@
 [
   {
+    "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
+      "ca": "El naixement de la primera cabina amb control avançat (cabover)",
+      "es": "El nacimiento de la primera cabina con control avanzado (cabover)"
+    },
+    "text": {
+      "ca": "L'any 1930, la marca Autocar va introduir el primer disseny de camió de cabina avançada comercialment reeixit. Aquest disseny va permetre moure el motor sota la cabina, escurçant així la distància total del vehicle i millorant notablement la maniobrabilitat en espais reduïts.",
+      "es": "En 1930, la marca Autocar introdujo el primer diseño de camión de cabina avanzada comercialmente exitoso. Este diseño permitió mover el motor debajo de la cabina, acortando así la distancia total del vehículo y mejorando notablemente la maniobrabilidad en espacios reducidos."
+    },
+    "fonts": [
+      {
+        "nom": "Autocar Trucks History",
+        "url": "https://www.autocartruck.com/history"
+      }
+    ],
+    "data": "2026-12-08"
+  },
+  {
     "categoria": "curiositat-tecnica",
     "any": "1946",
     "titol": {
