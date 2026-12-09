@@ -1,6 +1,29 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1924",
+    "titol": {
+      "ca": "El naixement de la primera caixa de canvis sincronitzada de potència",
+      "es": "El nacimiento de la primera caja de cambios sincronizada de potencia"
+    },
+    "text": {
+      "ca": "L'any 1924 es va patentar el primer sistema de sincronització, un avenç tecnològic que va facilitar enormement el canvi de marxes en els camions. Aquesta innovació va reduir el desgast dels engranatges i va millorar la seguretat en la conducció de vehicles pesants, marcant un abans i un després en la mecànica del transport.",
+      "es": "En 1924 se patentó el primer sistema de sincronización, un avance tecnológico que facilitó enormemente el cambio de marchas en los camiones. Esta innovación redujo el desgaste de los engranajes y mejoró la seguridad en la conducción de vehículos pesados, marcando un antes y un después en la mecánica del transporte."
+    },
+    "fonts": [
+      {
+        "nom": "SAE International",
+        "url": "https://www.sae.org"
+      },
+      {
+        "nom": "Britannica",
+        "url": "https://www.britannica.com"
+      }
+    ],
+    "data": "2026-12-09"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1930",
     "titol": {
       "ca": "El naixement de la primera cabina amb control avançat (cabover)",
