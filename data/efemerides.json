@@ -1,5 +1,24 @@
 [
   {
+    "categoria": "curiositat-tecnica",
+    "any": "2007",
+    "titol": {
+      "ca": "La grua mòbil telescòpica més potent del món",
+      "es": "La grúa móvil telescópica más potente del mundo"
+    },
+    "text": {
+      "ca": "Presentada l'any 2007, la Liebherr LTM 11200-9.1 està considerada la grua mòbil telescòpica més potent del món. Compta amb una capacitat màxima d'elevació de 1.200 tones i un braç de vuit seccions que s'estén fins als 100 metres d'alçada. Aquest gegant de nou eixos va revolucionar el muntatge industrial i el sector eòlic.",
+      "es": "Presentada en el año 2007, la Liebherr LTM 11200-9.1 está considerada la grúa móvil telescópica más potente del mundo. Cuenta con una capacidad máxima de elevación de 1.200 toneladas y una pluma de ocho secciones que se extiende hasta los 100 metros de altura. Este gigante de nueve ejes revolucionó el montaje industrial y el sector eólico."
+    },
+    "fonts": [
+      {
+        "nom": "Liebherr",
+        "url": "https://www.liebherr.com"
+      }
+    ],
+    "data": "2026-12-10"
+  },
+  {
     "categoria": "historia-maquinaria",
     "any": "1924",
     "titol": {
