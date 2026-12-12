@@ -1,6 +1,25 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1932",
+    "titol": {
+      "ca": "El naixement de la primera cabina amb estructura protectora",
+      "es": "El nacimiento de la primera cabina con estructura protectora"
+    },
+    "text": {
+      "ca": "L'any 1932, la companyia Caterpillar va introduir la primera estructura de protecció contra bolcaments (ROPS) en els seus tractors, millorant dràsticament la seguretat dels operaris en terrenys difícils. Aquest disseny pioner va establir les bases per als estàndards de seguretat actuals en tota la maquinària pesant i vehicles de construcció.",
+      "es": "En el año 1932, la compañía Caterpillar introdujo la primera estructura de protección contra vuelcos (ROPS) en sus tractores, mejorando drásticamente la seguridad de los operarios en terrenos difíciles. Este diseño pionero sentó las bases para los estándares de seguridad actuales en toda la maquinaria pesada y vehículos de construcción."
+    },
+    "fonts": [
+      {
+        "nom": "Caterpillar Inc. History",
+        "url": "https://www.caterpillar.com/en/company/history.html"
+      }
+    ],
+    "data": "2026-12-12"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1924",
     "titol": {
       "ca": "El naixement de la primera caixa de canvis de cinc velocitats",
