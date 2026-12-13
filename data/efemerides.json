@@ -1,6 +1,29 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
+      "ca": "El naixement de la primera cabina amb control de temperatura",
+      "es": "El nacimiento de la primera cabina con control de temperatura"
+    },
+    "text": {
+      "ca": "L'any 1930, els enginyers van començar a integrar els primers sistemes de calefacció a les cabines dels camions per millorar el confort dels conductors a l'hivern. Aquesta innovació va marcar un abans i un després en les condicions laborals del transport de llarga distància, augmentant significativament la seguretat en evitar la fatiga pel fred extrem.",
+      "es": "En el año 1930, los ingenieros comenzaron a integrar los primeros sistemas de calefacción en las cabinas de los camiones para mejorar el confort de los conductores en invierno. Esta innovación marcó un antes y un después en las condiciones laborales del transporte de larga distancia, aumentando significativamente la seguridad al evitar la fatiga por el frío extremo."
+    },
+    "fonts": [
+      {
+        "nom": "Society of Automotive Engineers",
+        "url": "https://www.sae.org"
+      },
+      {
+        "nom": "Smithsonian National Museum of American History",
+        "url": "https://americanhistory.si.edu"
+      }
+    ],
+    "data": "2026-12-13"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1932",
     "titol": {
       "ca": "El naixement de la primera cabina amb estructura protectora",
