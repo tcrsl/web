@@ -1,6 +1,25 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1931",
+    "titol": {
+      "ca": "El naixement de la primera cabina amb estructura protectora",
+      "es": "El nacimiento de la primera cabina con estructura protectora"
+    },
+    "text": {
+      "ca": "L'any 1931, Caterpillar va introduir la primera estructura de protecció contra el bolcament per a tractors i maquinària pesant. Aquesta innovació va marcar un abans i un després en la seguretat dels operaris, esdevenint el precursor dels actuals sistemes ROPS que protegeixen avui dia a tants conductors de camions i maquinaria.",
+      "es": "En 1931, Caterpillar introdujo la primera estructura de protección contra el vuelco para tractores y maquinaria pesada. Esta innovación marcó un antes y un después en la seguridad de los operarios, convirtiéndose en el precursor de los actuales sistemas ROPS que protegen hoy en día a tantos conductores de camiones y maquinaria."
+    },
+    "fonts": [
+      {
+        "nom": "Caterpillar",
+        "url": "https://www.caterpillar.com"
+      }
+    ],
+    "data": "2026-12-14"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1930",
     "titol": {
       "ca": "El naixement de la primera cabina amb control de temperatura",
