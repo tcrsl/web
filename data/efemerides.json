@@ -1,6 +1,29 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1910",
+    "titol": {
+      "ca": "El naixement de la primera cabina coberta",
+      "es": "El nacimiento de la primera cabina cubierta"
+    },
+    "text": {
+      "ca": "Abans de 1910, els conductors de camions estaven totalment exposats a la intempèrie. L'arribada de les primeres cabines cobertes va suposar una revolució en la comoditat laboral, protegint els professionals del fred i la pluja mentre realitzaven els seus serveis de transport.",
+      "es": "Antes de 1910, los conductores de camiones estaban totalmente expuestos a la intemperie. La llegada de las primeras cabinas cubiertas supuso una revolución en la comodidad laboral, protegiendo a los profesionales del frío y la lluvia mientras realizaban sus servicios de transporte."
+    },
+    "fonts": [
+      {
+        "nom": "Volvo Trucks History",
+        "url": "https://www.volvotrucks.com"
+      },
+      {
+        "nom": "Smithsonian National Museum of American History",
+        "url": "https://americanhistory.si.edu"
+      }
+    ],
+    "data": "2026-12-15"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1931",
     "titol": {
       "ca": "El naixement de la primera cabina amb estructura protectora",
