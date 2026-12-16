@@ -1,6 +1,29 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
+      "ca": "El naixement de la primera cabina amb control de temperatura",
+      "es": "El nacimiento de la primera cabina con control de temperatura"
+    },
+    "text": {
+      "ca": "L'any 1930, la companyia nord-americana International Harvester va introduir els primers sistemes de ventilació i calefacció en les cabines dels seus camions. Aquesta innovació va transformar radicalment el confort i la seguretat dels transportistes, permetent operacions eficients fins i tot en les condicions climàtiques més extremes.",
+      "es": "En el año 1930, la compañía estadounidense International Harvester introdujo los primeros sistemas de ventilación y calefacción en las cabinas de sus camiones. Esta innovación transformó radicalmente el confort y la seguridad de los transportistas, permitiendo operaciones eficientes incluso en las condiciones climáticas más extremas."
+    },
+    "fonts": [
+      {
+        "nom": "International Harvester Archives",
+        "url": "https://www.wisconsinhistory.org"
+      },
+      {
+        "nom": "Smithsonian National Museum of American History",
+        "url": "https://americanhistory.si.edu"
+      }
+    ],
+    "data": "2026-12-16"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1910",
     "titol": {
       "ca": "El naixement de la primera cabina coberta",
