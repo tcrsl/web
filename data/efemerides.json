@@ -3,6 +3,29 @@
     "categoria": "historia-maquinaria",
     "any": "1930",
     "titol": {
+      "ca": "El naixement de la primera cabina basculant",
+      "es": "El nacimiento de la primera cabina basculante"
+    },
+    "text": {
+      "ca": "L'any 1930, la marca Marmon-Herrington va revolucionar la logística presentant el primer camió amb cabina basculant. Aquesta innovació va permetre un accés molt més ràpid i senzill al motor per a les tasques de manteniment, transformant el disseny dels vehicles pesants per sempre.",
+      "es": "En el año 1930, la marca Marmon-Herrington revolucionó la logística presentando el primer camión con cabina basculante. Esta innovación permitió un acceso mucho más rápido y sencillo al motor para las tareas de mantenimiento, transformando el diseño de los vehículos pesados para siempre."
+    },
+    "fonts": [
+      {
+        "nom": "Marmon-Herrington Official History",
+        "url": "https://www.marmon-herrington.com"
+      },
+      {
+        "nom": "Society of Automotive Historians",
+        "url": "https://www.autohistory.org"
+      }
+    ],
+    "data": "2026-12-17"
+  },
+  {
+    "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
       "ca": "El naixement de la primera cabina amb control de temperatura",
       "es": "El nacimiento de la primera cabina con control de temperatura"
     },
