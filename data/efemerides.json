@@ -3,6 +3,29 @@
     "categoria": "historia-maquinaria",
     "any": "1930",
     "titol": {
+      "ca": "El desenvolupament de la grua de gelosia",
+      "es": "El desarrollo de la grúa de celosía"
+    },
+    "text": {
+      "ca": "Durant la dècada de 1930, les grues de gelosia van revolucionar l'elevació de càrregues gràcies a la seva estructura lleugera i resistent. Aquest disseny va permetre assolir altures i capacitats de càrrega inèdites fins aleshores, sent una peça clau en la construcció d'infraestructures modernes.",
+      "es": "Durante la década de 1930, las grúas de celosía revolucionaron la elevación de cargas gracias a su estructura ligera y resistente. Este diseño permitió alcanzar alturas y capacidades de carga inéditas hasta entonces, siendo una pieza clave en la construcción de infraestructuras modernas."
+    },
+    "fonts": [
+      {
+        "nom": "Manitowoc Cranes History",
+        "url": "https://www.manitowoc.com"
+      },
+      {
+        "nom": "The Association of Equipment Manufacturers",
+        "url": "https://www.aem.org"
+      }
+    ],
+    "data": "2026-12-19"
+  },
+  {
+    "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
       "ca": "El naixement de la primera cabina basculant",
       "es": "El nacimiento de la primera cabina basculante"
     },
