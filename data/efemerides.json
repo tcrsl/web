@@ -1,6 +1,25 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1924",
+    "titol": {
+      "ca": "El naixement de la primera caixa de canvis de cinc velocitats",
+      "es": "El nacimiento de la primera caja de cambios de cinco velocidades"
+    },
+    "text": {
+      "ca": "L'any 1924, la marca alemanya Benz va introduir la primera caixa de canvis de cinc velocitats en un camió, marcant una fita en l'eficiència del transport. Aquesta innovació va permetre als vehicles pesants afrontar pendents més pronunciats i optimitzar el consum de combustible en trajectes llargs. Va ser un pas decisiu cap a la tecnologia de transmissió moderna que fem servir actualment.",
+      "es": "En 1924, la marca alemana Benz introdujo la primera caja de cambios de cinco velocidades en un camión, marcando un hito en la eficiencia del transporte. Esta innovación permitió a los vehículos pesados afrontar pendientes más pronunciadas y optimizar el consumo de combustible en trayectos largos. Fue un paso decisivo hacia la tecnología de transmisión moderna que usamos actualmente."
+    },
+    "fonts": [
+      {
+        "nom": "Mercedes-Benz Group Media",
+        "url": "https://group-media.mercedes-benz.com"
+      }
+    ],
+    "data": "2026-12-20"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1930",
     "titol": {
       "ca": "El desenvolupament de la grua de gelosia",
