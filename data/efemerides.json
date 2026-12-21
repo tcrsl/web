@@ -1,6 +1,29 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
+      "ca": "El naixement de la primera cabina amb estructura d'acer",
+      "es": "El nacimiento de la primera cabina con estructura de acero"
+    },
+    "text": {
+      "ca": "Abans de la dècada de 1930, la majoria de cabines de camió combinaven fusta i xapa metàl·lica. L'any 1930, la marca White Motor Company va liderar la transició cap a les estructures totalment d'acer, millorant significativament la robustesa i la seguretat dels conductors en la carretera.",
+      "es": "Antes de la década de 1930, la mayoría de cabinas de camión combinaban madera y chapa metálica. En el año 1930, la marca White Motor Company lideró la transición hacia las estructuras totalmente de acero, mejorando significativamente la robustez y la seguridad de los conductores en la carretera."
+    },
+    "fonts": [
+      {
+        "nom": "White Motor Company Archives - Smithsonian Institution",
+        "url": "https://www.si.edu"
+      },
+      {
+        "nom": "Society of Automotive Engineers (SAE International)",
+        "url": "https://www.sae.org"
+      }
+    ],
+    "data": "2026-12-21"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1924",
     "titol": {
       "ca": "El naixement de la primera caixa de canvis de cinc velocitats",
