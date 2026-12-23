@@ -1,6 +1,29 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
+      "ca": "El naixement de la primera cabina basculant",
+      "es": "El nacimiento de la primera cabina basculante"
+    },
+    "text": {
+      "ca": "L'any 1930, la companyia nord-americana Fageol va introduir el sistema de cabina basculant. Aquesta innovació tècnica va permetre accedir fàcilment al motor per a tasques de manteniment, transformant el disseny dels camions moderns i millorant l'eficiència en el taller.",
+      "es": "En el año 1930, la compañía estadounidense Fageol introdujo el sistema de cabina basculante. Esta innovación técnica permitió acceder fácilmente al motor para tareas de mantenimiento, transformando el diseño de los camiones modernos y mejorando la eficiencia en el taller."
+    },
+    "fonts": [
+      {
+        "nom": "American Truck Historical Society",
+        "url": "https://www.aths.org"
+      },
+      {
+        "nom": "Smithsonian Institution",
+        "url": "https://www.si.edu"
+      }
+    ],
+    "data": "2026-12-23"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1924",
     "titol": {
       "ca": "El naixement de la primera caixa de canvis de cinc velocitats",
