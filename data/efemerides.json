@@ -3,6 +3,29 @@
     "categoria": "historia-maquinaria",
     "any": "1930",
     "titol": {
+      "ca": "El naixement de la primera cabina amb suspensió pròpia",
+      "es": "El nacimiento de la primera cabina con suspensión propia"
+    },
+    "text": {
+      "ca": "A la dècada de 1930, els enginyers van començar a introduir sistemes de suspensió independents per a la cabina del conductor. Aquesta innovació va reduir dràsticament les vibracions transmeses pel xassís, millorant significativament la comoditat i la salut dels transportistes en llargues jornades.",
+      "es": "En la década de 1930, los ingenieros comenzaron a introducir sistemas de suspensión independientes para la cabina del conductor. Esta innovación redujo drásticamente las vibraciones transmitidas por el chasis, mejorando significativamente la comodidad y la salud de los transportistas en largas jornadas."
+    },
+    "fonts": [
+      {
+        "nom": "Volvo Trucks History",
+        "url": "https://www.volvotrucks.com"
+      },
+      {
+        "nom": "Society of Automotive Engineers (SAE)",
+        "url": "https://www.sae.org"
+      }
+    ],
+    "data": "2026-12-24"
+  },
+  {
+    "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
       "ca": "El naixement de la primera cabina basculant",
       "es": "El nacimiento de la primera cabina basculante"
     },
