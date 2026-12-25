@@ -3,6 +3,29 @@
     "categoria": "historia-maquinaria",
     "any": "1930",
     "titol": {
+      "ca": "El naixement de la primera cabina amb control avançat (cabover)",
+      "es": "El nacimiento de la primera cabina con control avanzado (cabover)"
+    },
+    "text": {
+      "ca": "L'any 1930, Autocar Company va patentar el primer disseny de cabina avançada, situant el motor sota el seient del conductor. Aquesta innovació va revolucionar la logística en permetre camions més curts amb major espai de càrrega, convertint-se en l'estàndard per al transport urbà i pesant que coneixem avui.",
+      "es": "En 1930, Autocar Company patentó el primer diseño de cabina avanzada, situando el motor bajo el asiento del conductor. Esta innovación revolucionó la logística al permitir camiones más cortos con mayor espacio de carga, convirtiéndose en el estándar para el transporte urbano y pesado que conocemos hoy."
+    },
+    "fonts": [
+      {
+        "nom": "Autocar Trucks History",
+        "url": "https://www.autocartruck.com/history/"
+      },
+      {
+        "nom": "Smithsonian National Museum of American History",
+        "url": "https://americanhistory.si.edu/"
+      }
+    ],
+    "data": "2026-12-25"
+  },
+  {
+    "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
       "ca": "El naixement de la primera cabina amb suspensió pròpia",
       "es": "El nacimiento de la primera cabina con suspensión propia"
     },
