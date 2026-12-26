@@ -1,6 +1,25 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1924",
+    "titol": {
+      "ca": "El naixement de la primera caixa de canvis de cinc velocitats",
+      "es": "El nacimiento de la primera caja de cambios de cinco velocidades"
+    },
+    "text": {
+      "ca": "L'any 1924, la marca alemanya Benz & Cie va introduir la primera caixa de canvis de cinc velocitats per a vehicles industrials. Aquesta innovació va permetre als camions gestionar millor la potència del motor en pendents pronunciades, millorant considerablement l'eficiència del transport de càrregues pesades en aquella època.",
+      "es": "En el año 1924, la marca alemana Benz & Cie introdujo la primera caja de cambios de cinco velocidades para vehículos industriales. Esta innovación permitió a los camiones gestionar mejor la potencia del motor en pendientes pronunciadas, mejorando considerablemente la eficiencia del transporte de cargas pesadas en aquella época."
+    },
+    "fonts": [
+      {
+        "nom": "Mercedes-Benz Group Media",
+        "url": "https://group-media.mercedes-benz.com"
+      }
+    ],
+    "data": "2026-12-26"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1930",
     "titol": {
       "ca": "El naixement de la primera cabina amb control avançat (cabover)",
