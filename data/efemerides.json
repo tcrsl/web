@@ -1,6 +1,25 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1910",
+    "titol": {
+      "ca": "El naixement de la primera cabina d'acer",
+      "es": "El nacimiento de la primera cabina de acero"
+    },
+    "text": {
+      "ca": "L'any 1910, la companyia Autocar va marcar una fita en la seguretat en presentar la primera cabina fabricada totalment en acer per a camions comercials. Aquesta innovació va substituir les estructures de fusta, proporcionant als conductors una protecció molt més robusta i duradora contra les inclemències del temps i els possibles impactes.",
+      "es": "En el año 1910, la compañía Autocar marcó un hito en la seguridad al presentar la primera cabina fabricada totalmente en acero para camiones comerciales. Esta innovación sustituyó las estructuras de madera, proporcionando a los conductores una protección mucho más robusta y duradera contra las inclemencias del tiempo y los posibles impactos."
+    },
+    "fonts": [
+      {
+        "nom": "Autocar Trucks History",
+        "url": "https://www.autocartruck.com"
+      }
+    ],
+    "data": "2026-12-27"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1924",
     "titol": {
       "ca": "El naixement de la primera caixa de canvis de cinc velocitats",
