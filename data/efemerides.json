@@ -1,6 +1,29 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
+      "ca": "El naixement de la primera cabina amb suspensió independent",
+      "es": "El nacimiento de la primera cabina con suspensión independiente"
+    },
+    "text": {
+      "ca": "L'any 1930, els enginyers van començar a implementar sistemes de suspensió per a les cabines, millorant notablement la comoditat dels conductors. Aquesta innovació va reduir dràsticament les vibracions transmeses pel xassís, marcant un abans i un després en l'ergonomia del transport pesant de llarga distància.",
+      "es": "En el año 1930, los ingenieros comenzaron a implementar sistemas de suspensión para las cabinas, mejorando notablemente la comodidad de los conductores. Esta innovación redujo drásticamente las vibraciones transmitidas por el chasis, marcando un antes y un después en la ergonomía del transporte pesado de larga distancia."
+    },
+    "fonts": [
+      {
+        "nom": "Volvo Trucks History",
+        "url": "https://www.volvotrucks.com"
+      },
+      {
+        "nom": "Society of Automotive Engineers",
+        "url": "https://www.sae.org"
+      }
+    ],
+    "data": "2026-12-28"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1910",
     "titol": {
       "ca": "El naixement de la primera cabina d'acer",
