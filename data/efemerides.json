@@ -1,6 +1,25 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1923",
+    "titol": {
+      "ca": "El naixement de la tracció integral en vehicles pesants",
+      "es": "El nacimiento de la tracción integral en vehículos pesados"
+    },
+    "text": {
+      "ca": "L'any 1923, la companyia Four Wheel Drive Auto Company va revolucionar el transport pesant amb el llançament de camions amb tracció a les quatre rodes. Aquesta innovació va permetre als vehicles operar en terrenys extremadament complicats, marcant una fita en la capacitat de càrrega i la mobilitat del sector industrial.",
+      "es": "En el año 1923, la compañía Four Wheel Drive Auto Company revolucionó el transporte pesado con el lanzamiento de camiones con tracción a las cuatro ruedas. Esta innovación permitió a los vehículos operar en terrenos extremadamente complicados, marcando un hito en la capacidad de carga y la movilidad del sector industrial."
+    },
+    "fonts": [
+      {
+        "nom": "Wisconsin Automotive Museum",
+        "url": "https://wisconsinautomuseum.com"
+      }
+    ],
+    "data": "2026-12-31"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1924",
     "titol": {
       "ca": "El naixement de la primera caixa de canvis de cinc velocitats",
