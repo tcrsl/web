@@ -1,6 +1,29 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1930",
+    "titol": {
+      "ca": "El naixement de la caixa de canvis amb convertidor de parell",
+      "es": "El nacimiento de la caja de cambios con convertidor de par"
+    },
+    "text": {
+      "ca": "L'any 1930, les primeres transmissions hidràuliques van revolucionar el transport pesant en permetre un arrencada més suau sota grans càrregues. Aquesta innovació va eliminar la necessitat d'embragatges mecànics complexos, millorant significativament la vida útil dels motors i la facilitat de conducció en terrenys difícils.",
+      "es": "En el año 1930, las primeras transmisiones hidráulicas revolucionaron el transporte pesado al permitir un arranque más suave bajo grandes cargas. Esta innovación eliminó la necesidad de embragues mecánicos complejos, mejorando significativamente la vida útil de los motores y la facilidad de conducción en terrenos difíciles."
+    },
+    "fonts": [
+      {
+        "nom": "ZF Group History",
+        "url": "https://www.zf.com/mobile/en/company/heritage/history.html"
+      },
+      {
+        "nom": "Society of Automotive Engineers (SAE International)",
+        "url": "https://www.sae.org"
+      }
+    ],
+    "data": "2027-01-01"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1923",
     "titol": {
       "ca": "El naixement de la tracció integral en vehicles pesants",
