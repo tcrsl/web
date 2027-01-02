@@ -1,6 +1,29 @@
 [
   {
     "categoria": "historia-maquinaria",
+    "any": "1910",
+    "titol": {
+      "ca": "El naixement de la primera cabina amb parabrisa",
+      "es": "El nacimiento de la primera cabina con parabrisas"
+    },
+    "text": {
+      "ca": "Abans de 1910, els conductors de camions anaven completament exposats als elements del temps. L'arribada del parabrisa de vidre va suposar una revolució en la seguretat i el confort, permetent als professionals protegir-se del vent i de la pols mentre circulaven, transformant així l'experiència de conducció per sempre.",
+      "es": "Antes de 1910, los conductores de camiones iban completamente expuestos a los elementos del tiempo. La llegada del parabrisas de cristal supuso una revolución en la seguridad y el confort, permitiendo a los profesionales protegerse del viento y del polvo mientras circulaban, transformando así la experiencia de conducción para siempre."
+    },
+    "fonts": [
+      {
+        "nom": "Smithsonian National Museum of American History",
+        "url": "https://americanhistory.si.edu"
+      },
+      {
+        "nom": "Society of Automotive Engineers",
+        "url": "https://www.sae.org"
+      }
+    ],
+    "data": "2027-01-02"
+  },
+  {
+    "categoria": "historia-maquinaria",
     "any": "1930",
     "titol": {
       "ca": "El naixement de la caixa de canvis amb convertidor de parell",
